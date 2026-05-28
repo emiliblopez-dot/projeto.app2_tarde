@@ -1,8 +1,7 @@
-import 'package:aula15/pages/homepage.dart';
+import 'package:cora_projeto/pages/mylogin.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  WidgetsFlutterBinding.ensureInitialized();
   runApp(const MainApp());
 }
 
@@ -12,8 +11,10 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: "Crud app",
       debugShowCheckedModeBanner: false,
-      home: HomePage()
+      home: MyLogin(),
+      
     );
   }
 }
